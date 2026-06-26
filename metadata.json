@@ -1,0 +1,6 @@
+{
+  "name": "FarmProjects",
+  "description": "Full-cycle farm planning and operations app. Includes Gemini feasibility evaluations, budgeting, livestock modeling, crop rotation scheduler, weather agricultural advisories, and report exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
